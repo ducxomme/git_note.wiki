@@ -13,7 +13,13 @@
  Branch Dev:  `----dev_1-----dev_2`
  ==>  Git rebase dev:  Branch Fix==> `-----dev1-----dev2------fix1-----fix2   `
 
-## **4. `git reset --hard HEAD`: Reset all uncommited code
-         `git reset --hard commit_id` : reset code về vị trí commit_id
+## **4. Git Reset 
+- `git reset --hard HEAD`: Reset all uncommited code
+- `git reset --hard commit_id` : reset code về vị trí commit_id
 
-## **5. Pull Request** : Tạo yêu cầu merge code vào branch nào đó, cho phép comment vào code....
+## **5. Git stash: Lưu thay đổi hiện tại đang code nhưng ko phải commit 
+- `Git stash list` => Show list cái stash (`git stash` = `git stash push`)
+- `Git stash apply stash@{x}`: update code ở stash id x vào code hiện tại
+
+## **6. Pull Request** : 
+- Tạo yêu cầu merge code vào branch nào đó, cho phép comment vào code....
