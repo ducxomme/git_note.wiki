@@ -9,9 +9,9 @@
 - `Git merge "Tên branch" ` : merge code branch "Tên" -> branch đang đứng.
 
 ## **3. Git Rebase branch_A** : Merge code (cả các commit) branch A vào branch đang đứng.
- Branch Fix:  `----fix_1-----fix_2` (Branch đang đứng)
- Branch Dev:  `----dev_1-----dev_2`
- ==>  Git rebase dev:  Branch Fix==> `-----dev1-----dev2------fix1-----fix2   `
+- Branch Fix:  `----fix_1-----fix_2` (Branch đang đứng)
+- Branch Dev:  `----dev_1-----dev_2`
+- ==>  Git rebase dev:  Branch Fix==> `-----dev1-----dev2------fix1-----fix2   `
 
 ## **4. Git Reset 
 - `git reset --hard HEAD`: Reset all uncommited code
