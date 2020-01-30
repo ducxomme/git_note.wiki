@@ -21,5 +21,9 @@
 - `Git stash list` => Show list cái stash (`git stash` = `git stash push`)
 - `Git stash apply stash@{x}`: update code ở stash id x vào code hiện tại
 
+## **5. Git push: 
+- `git push -f origin _branchname_` : Ghi đè local branch lên remote
+- `git push --force-with-lease origin _branchname_` : Ghi đề nếu code ở local same value so với origin, Không ghi đề nếu code ở local doesn't same value ở origin (code do trong team up...)  
+
 ## **6. Pull Request** : 
 - Tạo yêu cầu merge code vào branch nào đó, cho phép comment vào code....
